@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ - Lê Thành Thái</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">DALATAURORA</span><span class="logo-dot">.</span>
+                </a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link"><i class="fas fa-home"></i><span>Trang chủ</span></a>
+                <a href="about.html" class="nav-link"><i class="fas fa-user"></i><span>Giới thiệu</span></a>
+                <a href="skills.html" class="nav-link"><i class="fas fa-code"></i><span>Kỹ năng</span></a>
+                <a href="projects.html" class="nav-link"><i class="fas fa-briefcase"></i><span>Dự án</span></a>
+                <a href="contact.html" class="nav-link active"><i class="fas fa-envelope"></i><span>Liên hệ</span></a>
+            </div>
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle" title="Chuyển chế độ sáng/tối">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="hero-title">Liên hệ</h1>
+            <p class="hero-subtitle">Hãy liên hệ với mình để thảo luận về dự án hoặc cơ hội hợp tác</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info animate-in">
+                    <h2 class="contact-title">
+                        <i class="fas fa-info-circle"></i>
+                        Thông tin liên hệ
+                    </h2>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <p>contact@dalataurora.id.vn</p>
+                                <a href="mailto:contact@dalataurora.id.vn" class="contact-link">Gửi email</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Điện thoại</h3>
+                                <p>+84 123 456 789</p>
+                                <a href="tel:+84123456789" class="contact-link">Gọi ngay</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Địa chỉ</h3>
+                                <p>Đà Lạt, Lâm Đồng, Việt Nam</p>
+                                <a href="https://maps.google.com/?q=Da+Lat+Lam+Dong+Vietnam" target="_blank" class="contact-link">Xem bản đồ</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Giờ làm việc</h3>
+                                <p>Thứ 2 - Thứ 6: 8:00 - 18:00</p>
+                                <p>Thứ 7: 8:00 - 12:00</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <h3>Kết nối mạng xã hội</h3>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon" title="Facebook">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="#" class="social-icon" title="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="social-icon" title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="social-icon" title="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-icon" title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-container animate-in">
+                    <h2 class="contact-title">
+                        <i class="fas fa-paper-plane"></i>
+                        Gửi tin nhắn
+                    </h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <div class="input-wrapper">
+                                <i class="fas fa-user input-icon"></i>
+                                <input type="text" id="name" name="name" placeholder="Họ và tên" required>
+                                <div class="input-line"></div>
+                            </div>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="input-wrapper">
+                                <i class="fas fa-envelope input-icon"></i>
+                                <input type="email" id="email" name="email" placeholder="Email" required>
+                                <div class="input-line"></div>
+                            </div>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="input-wrapper">
+                                <i class="fas fa-phone input-icon"></i>
+                                <input type="tel" id="phone" name="phone" placeholder="Số điện thoại">
+                                <div class="input-line"></div>
+                            </div>
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="input-wrapper">
+                                <i class="fas fa-tag input-icon"></i>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Chọn chủ đề</option>
+                                    <option value="project">Dự án mới</option>
+                                    <option value="collaboration">Hợp tác</option>
+                                    <option value="consultation">Tư vấn</option>
+                                    <option value="other">Khác</option>
+                                </select>
+                                <div class="input-line"></div>
+                            </div>
+                            <span class="error-message" id="subjectError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="input-wrapper">
+                                <i class="fas fa-comment input-icon"></i>
+                                <textarea id="message" name="message" placeholder="Nội dung tin nhắn" rows="5" required></textarea>
+                                <div class="input-line"></div>
+                            </div>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                <span class="btn-text">Gửi tin nhắn</span>
+                                <span class="btn-icon">
+                                    <i class="fas fa-paper-plane"></i>
+                                </span>
+                                <div class="btn-loading">
+                                    <i class="fas fa-spinner fa-spin"></i>
+                                </div>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <i class="fas fa-check-circle success-icon"></i>
+                <h3>Gửi tin nhắn thành công!</h3>
+            </div>
+            <div class="modal-body">
+                <p>Cảm ơn bạn đã liên hệ. Mình sẽ phản hồi trong thời gian sớm nhất!</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" onclick="closeModal()">Đóng</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Lê Thành Thái</h3>
+                    <p>Lập trình viên Full-Stack đam mê công nghệ và sáng tạo</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liên kết</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Trang chủ</a></li>
+                        <li><a href="about.html">Giới thiệu</a></li>
+                        <li><a href="skills.html">Kỹ năng</a></li>
+                        <li><a href="projects.html">Dự án</a></li>
+                        <li><a href="contact.html">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Liên hệ</h4>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-envelope"></i> contact@dalataurora.id.vn</p>
+                        <p><i class="fas fa-phone"></i> +84 123 456 789</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Đà Lạt, Lâm Đồng</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Lê Thành Thái. All rights reserved.</p>
+                <p>Designed with ❤️ by DALATAURORA</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 

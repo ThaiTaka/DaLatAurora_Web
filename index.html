@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lê Thành Thái - Portfolio | DALATAURORA.ID.VN</title>
+    <meta name="description" content="Portfolio của Lê Thành Thái - Lập trình viên Full-Stack tại Đại học Đà Lạt">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loading-screen">
+        <!-- Background floating elements -->
+        <div class="loading-background-elements">
+            <div class="floating-icon" style="--delay: 0s; --position: 10% 20%;">
+                <i class="fas fa-code"></i>
+            </div>
+            <div class="floating-icon" style="--delay: 1s; --position: 80% 15%;">
+                <i class="fas fa-palette"></i>
+            </div>
+            <div class="floating-icon" style="--delay: 2s; --position: 15% 70%;">
+                <i class="fas fa-mobile-alt"></i>
+            </div>
+            <div class="floating-icon" style="--delay: 3s; --position: 85% 75%;">
+                <i class="fas fa-database"></i>
+            </div>
+            <div class="floating-icon" style="--delay: 4s; --position: 50% 10%;">
+                <i class="fas fa-cloud"></i>
+            </div>
+            <div class="floating-icon" style="--delay: 5s; --position: 5% 85%;">
+                <i class="fas fa-cog"></i>
+            </div>
+        </div>
+        
+        <!-- Animated progress circles -->
+        <div class="progress-circles">
+            <div class="progress-circle" id="circle1">
+                <div class="circle-progress"></div>
+                <span class="circle-text">Loading...</span>
+            </div>
+            <div class="progress-circle" id="circle2">
+                <div class="circle-progress"></div>
+                <span class="circle-text">Preparing...</span>
+            </div>
+            <div class="progress-circle" id="circle3">
+                <div class="circle-progress"></div>
+                <span class="circle-text">Almost Ready...</span>
+            </div>
+        </div>
+        
+        <div class="loading-content">
+            <div class="loading-logo">
+                <!-- Fun animated popup instead of plain text -->
+                <div class="fun-popup" id="fun-popup">
+                    <div class="popup-content">
+                        <div class="popup-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <div class="popup-text">
+                            <span class="popup-title">DALATAURORA</span>
+                            <span class="popup-subtitle">Ready to Launch! 🚀</span>
+                        </div>
+                        <div class="popup-particles">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Rotating tech stack icons -->
+                <div class="tech-stack-icons">
+                    <div class="tech-icon" style="--rotation: 0deg;">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <div class="tech-icon" style="--rotation: 60deg;">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <div class="tech-icon" style="--rotation: 120deg;">
+                        <i class="fab fa-js-square"></i>
+                    </div>
+                    <div class="tech-icon" style="--rotation: 180deg;">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <div class="tech-icon" style="--rotation: 240deg;">
+                        <i class="fab fa-node-js"></i>
+                    </div>
+                    <div class="tech-icon" style="--rotation: 300deg;">
+                        <i class="fab fa-python"></i>
+                    </div>
+                </div>
+                
+                <div class="loading-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                
+                <!-- Loading Bar -->
+                <div class="loading-bar-container">
+                    <div class="loading-bar">
+                        <div class="loading-progress" id="loading-progress"></div>
+                    </div>
+                    <div class="loading-percentage" id="loading-percentage">0%</div>
+                </div>
+                
+                <!-- Loading status messages -->
+                <div class="loading-status" id="loading-status">
+                    <span class="status-message">Initializing...</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Bottom loading animation -->
+        <div class="loading-bottom">
+            <div class="loading-wave">
+                <div class="wave"></div>
+                <div class="wave"></div>
+                <div class="wave"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">DALATAURORA</span>
+                    <span class="logo-dot">.</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link active">
+                    <i class="fas fa-home"></i>
+                    <span>Trang chủ</span>
+                </a>
+                <a href="about.html" class="nav-link">
+                    <i class="fas fa-user"></i>
+                    <span>Giới thiệu</span>
+                </a>
+                <a href="skills.html" class="nav-link">
+                    <i class="fas fa-code"></i>
+                    <span>Kỹ năng</span>
+                </a>
+                <a href="projects.html" class="nav-link">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Dự án</span>
+                </a>
+                <a href="contact.html" class="nav-link">
+                    <i class="fas fa-envelope"></i>
+                    <span>Liên hệ</span>
+                </a>
+            </div>
+            
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle" title="Chuyển chế độ sáng/tối">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background">
+            <div class="hero-particles" id="particles"></div>
+            <div class="hero-gradient"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <i class="fas fa-code"></i>
+                        <span>Lập trình viên Full-Stack</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        <span class="title-line">Xin chào, tôi là</span>
+                        <span class="title-name">Lê Thành Thái</span>
+                        <span class="title-subtitle">Sinh viên Công nghệ thông tin</span>
+                    </h1>
+                    
+                    <p class="hero-description">
+                        Tôi là một lập trình viên trẻ đam mê công nghệ, chuyên về phát triển web và ứng dụng di động. 
+                        Với 3+ năm kinh nghiệm và 15+ dự án hoàn thành, tôi luôn tìm kiếm những thách thức mới để phát triển bản thân.
+                    </p>
+                    
+                    <div class="hero-buttons">
+                        <a href="projects.html" class="btn btn-primary btn-hero">
+                            <i class="fas fa-rocket"></i>
+                            <span>Xem dự án</span>
+                        </a>
+                        <a href="contact.html" class="btn btn-secondary btn-hero">
+                            <i class="fas fa-envelope"></i>
+                            <span>Liên hệ</span>
+                        </a>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="3">0</span>
+                            <span class="stat-label">Năm kinh nghiệm</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="15">0</span>
+                            <span class="stat-label">Dự án hoàn thành</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="5">0</span>
+                            <span class="stat-label">Ngôn ngữ lập trình</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                                            <div class="profile-card">
+                            <div class="profile-image">
+                                <img src="28c24749b00a06545f1b.jpg" alt="Lê Thành Thái" class="profile-img">
+                                <div class="profile-overlay">
+                                    <div class="profile-status">
+                                        <span class="status-dot"></span>
+                                        <span class="status-text">Đang hoạt động</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="profile-info">
+                                <h3 class="profile-name">Lê Thành Thái</h3>
+                                <p class="profile-age">21 tuổi</p>
+                                <div class="profile-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Đà Lạt, Lâm Đồng</span>
+                                </div>
+                            </div>
+                            
+                            <div class="profile-stats">
+                                <div class="profile-stat">
+                                    <span class="stat-number" data-target="3">0</span>
+                                    <span class="stat-label">Năm kinh nghiệm</span>
+                                </div>
+                                <div class="profile-stat">
+                                    <span class="stat-number" data-target="15">0</span>
+                                    <span class="stat-label">Dự án hoàn thành</span>
+                                </div>
+                            </div>
+                            
+                            <div class="profile-skills">
+                                <h4>Kỹ năng chính</h4>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">JavaScript</span>
+                                    <span class="skill-tag">React</span>
+                                    <span class="skill-tag">Node.js</span>
+                                    <span class="skill-tag">Python</span>
+                                    <span class="skill-tag">Mobile Dev</span>
+                                </div>
+                            </div>
+                            
+                            <div class="profile-social">
+                                <a href="#" class="social-link" title="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" class="social-link" title="LinkedIn">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                                <a href="#" class="social-link" title="Facebook">
+                                    <i class="fab fa-facebook"></i>
+                                </a>
+                                <a href="#" class="social-link" title="Instagram">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </div>
+                            
+                            <div class="profile-cta">
+                                <a href="contact.html" class="btn btn-primary btn-small">
+                                    <i class="fas fa-envelope"></i>
+                                    Liên hệ ngay
+                                </a>
+                            </div>
+                        </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span>Cuộn xuống</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Preview Section -->
+    <section class="about-preview">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Về tôi</h2>
+                <p class="section-subtitle">Tìm hiểu thêm về con người và đam mê của tôi</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Tôi là sinh viên năm 3 ngành Công nghệ thông tin tại Đại học Đà Lạt. 
+                        Với niềm đam mê mãnh liệt với công nghệ, tôi đã tự học và phát triển 
+                        kỹ năng lập trình từ khi còn rất trẻ.
+                    </p>
+                    <p>
+                        Chuyên môn của tôi bao gồm phát triển web frontend và backend, 
+                        ứng dụng di động, và các công nghệ mới nhất như AI/ML.
+                    </p>
+                    <a href="about.html" class="btn btn-outline">Đọc thêm</a>
+                </div>
+                
+                <div class="about-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Học tập</h3>
+                        <p>Luôn cập nhật kiến thức mới</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Sáng tạo</h3>
+                        <p>Giải pháp độc đáo cho mọi vấn đề</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Hợp tác</h3>
+                        <p>Làm việc nhóm hiệu quả</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Preview Section -->
+    <section class="skills-preview">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kỹ năng chính</h2>
+                <p class="section-subtitle">Những công nghệ tôi thành thạo</p>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML5 & CSS3</h3>
+                    <div class="skill-level">
+                        <div class="skill-bar" data-level="95">
+                            <div class="skill-fill"></div>
+                        </div>
+                        <span class="skill-percentage">95%</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-js-square"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <div class="skill-level">
+                        <div class="skill-bar" data-level="90">
+                            <div class="skill-fill"></div>
+                        </div>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <h3>React</h3>
+                    <div class="skill-level">
+                        <div class="skill-bar" data-level="85">
+                            <div class="skill-fill"></div>
+                        </div>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-node-js"></i>
+                    </div>
+                    <h3>Node.js</h3>
+                    <div class="skill-level">
+                        <div class="skill-bar" data-level="80">
+                            <div class="skill-fill"></div>
+                        </div>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skills-cta">
+                <a href="skills.html" class="btn btn-primary">Xem tất cả kỹ năng</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Preview Section -->
+    <section class="projects-preview">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Dự án nổi bật</h2>
+                <p class="section-subtitle">Một số dự án tôi đã hoàn thành</p>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="project1.jpg" alt="E-commerce Website">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>E-commerce Website</h3>
+                        <p>Website bán hàng trực tuyến với đầy đủ tính năng</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="project2.jpg" alt="Mobile App">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Task Management App</h3>
+                        <p>Ứng dụng quản lý công việc cho doanh nghiệp</p>
+                        <div class="project-tech">
+                            <span>React Native</span>
+                            <span>Firebase</span>
+                            <span>Redux</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="project3.jpg" alt="Portfolio Website">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Portfolio Website</h3>
+                        <p>Website giới thiệu cá nhân với thiết kế hiện đại</p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="projects-cta">
+                <a href="projects.html" class="btn btn-primary">Xem tất cả dự án</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Content Sections -->
+    
+    <!-- Services Section -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Dịch vụ của tôi</h2>
+                <p class="section-subtitle">Những gì tôi có thể làm cho bạn</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Phát triển Web</h3>
+                    <p>Tạo ra những website hiện đại, responsive và tối ưu SEO với công nghệ mới nhất</p>
+                    <ul class="service-features">
+                        <li>Website doanh nghiệp</li>
+                        <li>E-commerce</li>
+                        <li>Blog & CMS</li>
+                        <li>Web App</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Ứng dụng Mobile</h3>
+                    <p>Phát triển ứng dụng di động cross-platform với React Native và Flutter</p>
+                    <ul class="service-features">
+                        <li>iOS & Android</li>
+                        <li>Cross-platform</li>
+                        <li>Native Performance</li>
+                        <li>App Store Ready</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Backend & API</h3>
+                    <p>Xây dựng hệ thống backend mạnh mẽ với database và API RESTful</p>
+                    <ul class="service-features">
+                        <li>RESTful APIs</li>
+                        <li>Database Design</li>
+                        <li>Authentication</li>
+                        <li>Cloud Deployment</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Khách hàng nói gì</h2>
+                <p class="section-subtitle">Những phản hồi từ khách hàng đã hợp tác</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Thái là một developer rất tài năng và chuyên nghiệp. Dự án được hoàn thành đúng hạn và chất lượng vượt mong đợi!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Nguyễn Văn A</h4>
+                            <span>CEO, TechStartup</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Làm việc với Thái rất dễ chịu. Anh ấy luôn lắng nghe ý kiến và đưa ra những giải pháp tối ưu cho dự án."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Trần Thị B</h4>
+                            <span>Product Manager, DigitalCorp</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Code của Thái rất clean và maintainable. Team chúng tôi rất hài lòng với kết quả cuối cùng!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Lê Văn C</h4>
+                            <span>Tech Lead, InnovationLab</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Blog & Insights</h2>
+                <p class="section-subtitle">Chia sẻ kiến thức và kinh nghiệm</p>
+            </div>
+            
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-category">Technology</div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>React 18: Những tính năng mới đáng chú ý</h3>
+                        <p>Khám phá những cải tiến quan trọng trong React 18 và cách áp dụng vào dự án thực tế...</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> 15/12/2024</span>
+                            <span><i class="far fa-clock"></i> 5 phút đọc</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-category">Development</div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Best Practices cho TypeScript</h3>
+                        <p>Những quy tắc và kinh nghiệm để viết TypeScript code clean và maintainable...</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> 10/12/2024</span>
+                            <span><i class="far fa-clock"></i> 8 phút đọc</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-category">Career</div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Làm thế nào để trở thành Full-Stack Developer</h3>
+                        <p>Hành trình từ beginner đến full-stack developer và những kỹ năng cần thiết...</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> 05/12/2024</span>
+                            <span><i class="far fa-clock"></i> 12 phút đọc</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Sẵn sàng bắt đầu dự án của bạn?</h2>
+                <p>Hãy liên hệ với tôi để thảo luận về ý tưởng và biến nó thành hiện thực</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Liên hệ ngay</a>
+                    <a href="projects.html" class="btn btn-outline">Xem portfolio</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Lê Thành Thái</h3>
+                    <p>Lập trình viên Full-Stack đam mê công nghệ và sáng tạo</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Liên kết</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Trang chủ</a></li>
+                        <li><a href="about.html">Giới thiệu</a></li>
+                        <li><a href="skills.html">Kỹ năng</a></li>
+                        <li><a href="projects.html">Dự án</a></li>
+                        <li><a href="contact.html">Liên hệ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Liên hệ</h4>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-envelope"></i> contact@dalataurora.id.vn</p>
+                        <p><i class="fas fa-phone"></i> +84 123 456 789</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Đà Lạt, Lâm Đồng</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Lê Thành Thái. All rights reserved.</p>
+                <p>Designed with ❤️ by DALATAURORA</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
